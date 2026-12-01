@@ -68,7 +68,8 @@ jobs:
 
       - name: 取数（15 站 × 13 表）
         shell: pwsh
-        run: python _extract/fetch_kdocs.py
+        # 经兼容执行器启动（金山接口取值字段变更时自动修补，源码已修则原样执行）
+        run: python _extract/_compat_run.py _extract/fetch_kdocs.py
 
       - name: 取数体检（防止空跑污染线上）
         shell: pwsh
@@ -93,6 +94,12 @@ jobs:
           Write-Host "generatedAt = $($j.generatedAt)"
           Write-Host "站点数 = $($j.stations.Count)"
           if ($j.stations.Count -lt 12) { throw "汇总异常：仅 $($j.stations.Count) 站（阈值 12），本次不发布。" }
+          # ★ 2026-12-01 加：站点数够但数据全空也要拦（金山接口变更曾导致空壳数据被发布）
+          $tanks = ($j.stations | ForEach-Object { $_.tanks.Count } | Measure-Object -Sum).Sum
+          $stock = [double]$j.company.totalStockL
+          Write-Host "罐数合计 = $tanks ；库存合计 = $stock L"
+          if ($tanks -lt 50) { throw "汇总异常：罐数合计 $tanks（阈值 50），疑似取数为空，本次不发布。" }
+          if ($stock -le 0) { throw "汇总异常：库存合计 $stock L，疑似取数为空，本次不发布。" }
 
       - name: 发布到 GitHub Pages
         shell: pwsh
