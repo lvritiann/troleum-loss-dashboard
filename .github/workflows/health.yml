@@ -68,7 +68,7 @@ jobs:
       - name: 卸油数据体检
         shell: pwsh
         run: |
-          python _extract/_check_unload_health.py
+          python _extract/_compat_run.py _extract/_check_unload_health.py
           $code = $LASTEXITCODE
           Write-Host "体检退出码: $code"
           if ($code -eq 1) {
