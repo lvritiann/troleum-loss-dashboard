@@ -59,4 +59,5 @@ jobs:
 
       - name: 销售同步（日报泵码 → 罐表 B 列）
         shell: pwsh
-        run: python _extract/_sync_sales_to_tanks.py
+        # 经兼容执行器启动
+        run: python _extract/_compat_run.py _extract/_sync_sales_to_tanks.py
