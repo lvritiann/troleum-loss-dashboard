@@ -75,7 +75,10 @@ jobs:
         run: |
           $days = "15"
           if (-not [string]::IsNullOrWhiteSpace($env:INPUT_DAYS)) { $days = $env:INPUT_DAYS }
-          $mode = "--apply"
-          if ($env:INPUT_DRY -eq "1") { $mode = "" }
-          Write-Host "本次：保留最近 $days 天，模式 $mode"
-          python _extract/clean_atable.py --days $days $mode
+          if ($env:INPUT_DRY -eq "1") {
+            Write-Host "本次：保留最近 $days 天，预览模式（不删除）"
+            python _extract/clean_atable.py --days $days
+          } else {
+            Write-Host "本次：保留最近 $days 天，实删模式"
+            python _extract/clean_atable.py --days $days --apply
+          }
