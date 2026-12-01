@@ -75,4 +75,5 @@ jobs:
           if ($env:SCHEDULE -eq "30 0 * * *" -or $env:SCHEDULE -eq "0 1 * * *") { $since = "3" }
           if (-not [string]::IsNullOrWhiteSpace($env:INPUT_SINCE)) { $since = $env:INPUT_SINCE }
           Write-Host "本次处理窗口：最近 $since 天的提交（触发源：$($env:SCHEDULE)）"
-          python _extract/_sync_form_to_tanks.py --since $since
+          # 经兼容执行器启动（金山接口坐标字段变更时自动修补，源码已修则原样执行）
+          python _extract/_compat_run.py _extract/_sync_form_to_tanks.py --since $since
