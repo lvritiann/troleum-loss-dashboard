@@ -29866,9 +29866,9 @@
       },
       {
        "date": "2026-12-05",
-       "lossL": -14447.07,
+       "lossL": -31583.45,
        "lossRate5": 0.0,
-       "unloadL": 0.0
+       "unloadL": 17136.38
       }
      ],
      "win7": {
@@ -30116,7 +30116,7 @@
      ],
      "lossAvg5L": 0.0,
      "lossRateAvg5": 0.0,
-     "density": 823.8025204630302,
+     "density": 823.7592067204237,
      "last5Raw": [
       {
        "date": "2026-12-01",
@@ -30672,7 +30672,7 @@
      ],
      "lossAvg5L": 0.0,
      "lossRateAvg5": 0.0,
-     "density": 823.8025204630302,
+     "density": 823.7592067204237,
      "last5Raw": [
       {
        "date": "2026-12-01",
@@ -30870,9 +30870,9 @@
       },
       {
        "date": "2026-12-05",
-       "lossL": 12001.16,
+       "lossL": -14777.66,
        "lossRate5": 0.0,
-       "unloadL": 0.0
+       "unloadL": 26778.82
       }
      ],
      "win7": {
@@ -31228,9 +31228,9 @@
       },
       {
        "date": "2026-12-05",
-       "lossL": -15390.44,
+       "lossL": -37166.53,
        "lossRate5": 0.0,
-       "unloadL": 0.0
+       "unloadL": 21776.09
       }
      ],
      "win7": {
@@ -31478,7 +31478,7 @@
      ],
      "lossAvg5L": 0.0,
      "lossRateAvg5": 0.0,
-     "density": 823.8025204630302,
+     "density": 823.7592067204237,
      "last5Raw": [
       {
        "date": "2026-12-01",
@@ -31756,7 +31756,7 @@
      ],
      "lossAvg5L": 0.0,
      "lossRateAvg5": 0.0,
-     "density": 823.8025204630302,
+     "density": 823.7592067204237,
      "last5Raw": [
       {
        "date": "2026-12-01",
@@ -32034,7 +32034,7 @@
      ],
      "lossAvg5L": 0.0,
      "lossRateAvg5": 0.0,
-     "density": 823.8025204630302,
+     "density": 823.7592067204237,
      "last5Raw": [
       {
        "date": "2026-12-01",
@@ -39361,6 +39361,46 @@
      "tank": "西1",
      "volumeL": 24706.04,
      "massT": 18.05,
+     "gainLossT": -0.01
+    },
+    {
+     "date": "2026-12-05",
+     "product": "0#柴油",
+     "station": "富平",
+     "truck": "陕AEU312",
+     "tank": "东3",
+     "volumeL": 17136.38,
+     "massT": 14.08,
+     "gainLossT": 0.0
+    },
+    {
+     "date": "2026-12-05",
+     "product": "0#柴油",
+     "station": "富平",
+     "truck": "陕AEU312",
+     "tank": "西3",
+     "volumeL": 21776.09,
+     "massT": 17.89,
+     "gainLossT": -0.03
+    },
+    {
+     "date": "2026-12-05",
+     "product": "92#汽油",
+     "station": "富平",
+     "truck": "陕AUX236",
+     "tank": "东1",
+     "volumeL": 16782.08,
+     "massT": 12.32,
+     "gainLossT": 0.0
+    },
+    {
+     "date": "2026-12-05",
+     "product": "92#汽油",
+     "station": "富平",
+     "truck": "陕AUX236",
+     "tank": "西1",
+     "volumeL": 26778.82,
+     "massT": 19.67,
      "gainLossT": -0.01
     }
    ]
@@ -67455,6 +67495,26 @@
      "volumeL": 10262.81,
      "massT": 8.49,
      "gainLossT": -0.03
+    },
+    {
+     "date": "2026-12-05",
+     "product": "92#汽油",
+     "station": "南沙",
+     "truck": "陕ACC866",
+     "tank": "北2",
+     "volumeL": 13523.11,
+     "massT": 9.96,
+     "gainLossT": 0.0
+    },
+    {
+     "date": "2026-12-05",
+     "product": "92#汽油",
+     "station": "南沙",
+     "truck": "陕ACC866",
+     "tank": "南2",
+     "volumeL": 10578.02,
+     "massT": 7.79,
+     "gainLossT": -0.02
     }
    ]
   },
@@ -91030,7 +91090,7 @@
      ],
      "lossAvg5L": 0.0,
      "lossRateAvg5": 0.0,
-     "density": 822.4818219754939,
+     "density": 822.3759900122478,
      "last5Raw": [
       {
        "date": "2026-12-01",
@@ -91308,7 +91368,7 @@
      ],
      "lossAvg5L": 0.0,
      "lossRateAvg5": 0.0,
-     "density": 822.4818219754939,
+     "density": 822.3759900122478,
      "last5Raw": [
       {
        "date": "2026-12-01",
@@ -92680,7 +92740,7 @@
      ],
      "lossAvg5L": 0.0,
      "lossRateAvg5": 0.0,
-     "density": 822.4818219754939,
+     "density": 822.3759900122478,
      "last5Raw": [
       {
        "date": "2026-12-01",
@@ -92958,7 +93018,7 @@
      ],
      "lossAvg5L": 0.0,
      "lossRateAvg5": 0.0,
-     "density": 822.4818219754939,
+     "density": 822.3759900122478,
      "last5Raw": [
       {
        "date": "2026-12-01",
@@ -96776,6 +96836,26 @@
      "volumeL": 38958.31,
      "massT": 31.98,
      "gainLossT": -0.02
+    },
+    {
+     "date": "2026-12-05",
+     "product": "0#柴油",
+     "station": "旬阳",
+     "truck": "陕A AW856",
+     "tank": "北3",
+     "volumeL": 20028.89,
+     "massT": 16.4,
+     "gainLossT": 0.0
+    },
+    {
+     "date": "2026-12-05",
+     "product": "0#柴油",
+     "station": "旬阳",
+     "truck": "陕A AW856",
+     "tank": "北4",
+     "volumeL": 19053.71,
+     "massT": 15.6,
+     "gainLossT": -0.01
     }
    ]
   },
@@ -143378,6 +143458,46 @@
    "gainLossT": -0.01
   },
   {
+   "date": "2026-12-05",
+   "product": "0#柴油",
+   "station": "富平",
+   "truck": "陕AEU312",
+   "tank": "东3",
+   "volumeL": 17136.38,
+   "massT": 14.08,
+   "gainLossT": 0.0
+  },
+  {
+   "date": "2026-12-05",
+   "product": "0#柴油",
+   "station": "富平",
+   "truck": "陕AEU312",
+   "tank": "西3",
+   "volumeL": 21776.09,
+   "massT": 17.89,
+   "gainLossT": -0.03
+  },
+  {
+   "date": "2026-12-05",
+   "product": "92#汽油",
+   "station": "富平",
+   "truck": "陕AUX236",
+   "tank": "东1",
+   "volumeL": 16782.08,
+   "massT": 12.32,
+   "gainLossT": 0.0
+  },
+  {
+   "date": "2026-12-05",
+   "product": "92#汽油",
+   "station": "富平",
+   "truck": "陕AUX236",
+   "tank": "西1",
+   "volumeL": 26778.82,
+   "massT": 19.67,
+   "gainLossT": -0.01
+  },
+  {
    "date": "2026-01-04",
    "product": "92.0",
    "station": "韩城",
@@ -161656,6 +161776,26 @@
    "volumeL": 10262.81,
    "massT": 8.49,
    "gainLossT": -0.03
+  },
+  {
+   "date": "2026-12-05",
+   "product": "92#汽油",
+   "station": "南沙",
+   "truck": "陕ACC866",
+   "tank": "北2",
+   "volumeL": 13523.11,
+   "massT": 9.96,
+   "gainLossT": 0.0
+  },
+  {
+   "date": "2026-12-05",
+   "product": "92#汽油",
+   "station": "南沙",
+   "truck": "陕ACC866",
+   "tank": "南2",
+   "volumeL": 10578.02,
+   "massT": 7.79,
+   "gainLossT": -0.02
   },
   {
    "date": "2026-01-02",
@@ -181596,6 +181736,26 @@
    "volumeL": 38958.31,
    "massT": 31.98,
    "gainLossT": -0.02
+  },
+  {
+   "date": "2026-12-05",
+   "product": "0#柴油",
+   "station": "旬阳",
+   "truck": "陕A AW856",
+   "tank": "北3",
+   "volumeL": 20028.89,
+   "massT": 16.4,
+   "gainLossT": 0.0
+  },
+  {
+   "date": "2026-12-05",
+   "product": "0#柴油",
+   "station": "旬阳",
+   "truck": "陕A AW856",
+   "tank": "北4",
+   "volumeL": 19053.71,
+   "massT": 15.6,
+   "gainLossT": -0.01
   },
   {
    "date": "2026-01-03",
