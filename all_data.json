@@ -111054,7 +111054,7 @@
      ],
      "lossAvg5L": 0.0,
      "lossRateAvg5": 0.0,
-     "density": 823.8915120739379,
+     "density": 823.8584324958753,
      "last5Raw": [
       {
        "date": "2026-12-03",
@@ -112698,7 +112698,7 @@
      ],
      "lossAvg5L": 0.0,
      "lossRateAvg5": 0.0,
-     "density": 823.8915120739379,
+     "density": 823.8584324958753,
      "last5Raw": [
       {
        "date": "2026-12-03",
@@ -120214,6 +120214,16 @@
      "truck": "陕AEW917",
      "tank": "西2",
      "volumeL": 39006.99,
+     "massT": 31.98,
+     "gainLossT": -0.02
+    },
+    {
+     "date": "2026-12-07",
+     "product": "0#柴油",
+     "station": "天汉水城",
+     "truck": "陕AEW917",
+     "tank": "东2",
+     "volumeL": 38986.41,
      "massT": 31.98,
      "gainLossT": -0.02
     }
@@ -192308,6 +192318,16 @@
    "truck": "陕AEW917",
    "tank": "西2",
    "volumeL": 39006.99,
+   "massT": 31.98,
+   "gainLossT": -0.02
+  },
+  {
+   "date": "2026-12-07",
+   "product": "0#柴油",
+   "station": "天汉水城",
+   "truck": "陕AEW917",
+   "tank": "东2",
+   "volumeL": 38986.41,
    "massT": 31.98,
    "gainLossT": -0.02
   }
