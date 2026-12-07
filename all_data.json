@@ -14,46 +14,46 @@
  "company": {
   "byProduct": {
    "92#汽油": {
-    "stockL": 1090317.0,
-    "stockT": 807.3,
-    "lossAvg5L": -39.82,
-    "lossSum5L": -1592.79,
+    "stockL": 1087722.0,
+    "stockT": 805.4,
+    "lossAvg5L": -39.8,
+    "lossSum5L": -1592.2,
     "lossRateAvg5": -0.00146,
     "anomalyCount": 2
    },
    "95#汽油": {
-    "stockL": 783690.1,
-    "stockT": 585.5,
-    "lossAvg5L": 10.0,
-    "lossSum5L": 329.99,
+    "stockL": 789333.1,
+    "stockT": 590.5,
+    "lossAvg5L": 9.99,
+    "lossSum5L": 329.71,
     "lossRateAvg5": 0.00042,
     "anomalyCount": 1
    },
    "0#柴油": {
-    "stockL": 1552116.9,
-    "stockT": 1283.0,
-    "lossAvg5L": 334.11,
-    "lossSum5L": 34079.5,
-    "lossRateAvg5": 0.02196,
+    "stockL": 1564372.0,
+    "stockT": 1293.5,
+    "lossAvg5L": 334.14,
+    "lossSum5L": 34082.69,
+    "lossRateAvg5": 0.02179,
     "anomalyCount": 5
    }
   },
-  "totalStockL": 3426124.0,
-  "totalStockT": 2675.9,
+  "totalStockL": 3441427.0,
+  "totalStockT": 2689.4,
   "windows": {
    "win7": {
     "days": 7,
-    "lossSumL": 24520.89,
-    "lossRate": 7.16,
-    "unloadSumL": 1796875.6,
+    "lossSumL": 24293.46,
+    "lossRate": 7.06,
+    "unloadSumL": 1835629.5,
     "tanksCovered": 180,
     "tanksTotal": 180
    },
    "win30": {
     "days": 30,
-    "lossSumL": -9858.22,
-    "lossRate": -2.88,
-    "unloadSumL": 10064122.4,
+    "lossSumL": -9752.22,
+    "lossRate": -2.83,
+    "unloadSumL": 10024348.3,
     "tanksCovered": 180,
     "tanksTotal": 180
    }
@@ -21179,27 +21179,27 @@
    "name": "汉中",
    "byProduct": {
     "92#汽油": {
-     "stockL": 62068.0,
-     "stockT": 45.9,
-     "lossAvg5L": -0.45,
-     "lossSum5L": -0.91,
+     "stockL": 59473.0,
+     "stockT": 44.0,
+     "lossAvg5L": -0.16,
+     "lossSum5L": -0.32,
      "lossRateAvg5": -1e-05,
      "anomalyCount": 0
     },
     "95#汽油": {
-     "stockL": 85059.0,
-     "stockT": 64.7,
-     "lossAvg5L": 1.03,
-     "lossSum5L": 3.09,
-     "lossRateAvg5": 4e-05,
+     "stockL": 90702.0,
+     "stockT": 69.7,
+     "lossAvg5L": 0.96,
+     "lossSum5L": 2.87,
+     "lossRateAvg5": 3e-05,
      "anomalyCount": 0
     },
     "0#柴油": {
-     "stockL": 135315.0,
-     "stockT": 108.7,
-     "lossAvg5L": 0.71,
-     "lossSum5L": 4.98,
-     "lossRateAvg5": 4e-05,
+     "stockL": 147570.0,
+     "stockT": 119.1,
+     "lossAvg5L": 1.16,
+     "lossSum5L": 8.14,
+     "lossRateAvg5": 6e-05,
      "anomalyCount": 0
     }
    },
@@ -21207,15 +21207,9 @@
     {
      "tank": "东1",
      "product": "92#汽油",
-     "stockL": 22388.0,
-     "stockT": 16.56712,
+     "stockL": 21538.0,
+     "stockT": 15.93812,
      "last5": [
-      {
-       "date": "2026-12-01",
-       "lossL": -1.59,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-12-02",
        "lossL": -0.12,
@@ -21239,15 +21233,15 @@
        "lossL": 0.04,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 0.31,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
      "series": [
-      {
-       "date": "2026-11-06",
-       "lossL": 2.83,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-11-07",
        "lossL": 1.03,
@@ -21421,18 +21415,18 @@
        "lossL": 0.04,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 0.31,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
-     "lossAvg5L": -0.71,
+     "lossAvg5L": -0.12,
      "lossRateAvg5": 0.0,
      "density": 740.0,
      "last5Raw": [
-      {
-       "date": "2026-12-01",
-       "lossL": -1.59,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-12-02",
        "lossL": -0.12,
@@ -21456,26 +21450,32 @@
        "lossL": 0.04,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 0.31,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
      "win7": {
       "days": 7,
-      "from": "2026-11-29",
-      "to": "2026-12-05",
+      "from": "2026-11-30",
+      "to": "2026-12-06",
       "n": 7,
-      "lossSumL": -0.1,
-      "lossAvgL": -0.01,
+      "lossSumL": -0.97,
+      "lossAvgL": -0.14,
       "lossRateAvg": 0,
       "unloadSumL": 0,
       "unloadDays": 0
      },
      "win30": {
       "days": 30,
-      "from": "2026-11-06",
-      "to": "2026-12-05",
+      "from": "2026-11-07",
+      "to": "2026-12-06",
       "n": 30,
-      "lossSumL": -213.3,
-      "lossAvgL": -7.11,
+      "lossSumL": -215.82,
+      "lossAvgL": -7.19,
       "lossRateAvg": 0.0,
       "unloadSumL": 26130.9,
       "unloadDays": 1
@@ -21485,15 +21485,9 @@
     {
      "tank": "东2",
      "product": "95#汽油",
-     "stockL": 31649.0,
-     "stockT": 23.42026,
+     "stockL": 30362.0,
+     "stockT": 22.46788,
      "last5": [
-      {
-       "date": "2026-12-01",
-       "lossL": 2.8,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-12-02",
        "lossL": 1.66,
@@ -21517,15 +21511,15 @@
        "lossL": 0.65,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 1.21,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
      "series": [
-      {
-       "date": "2026-11-06",
-       "lossL": 3.1,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-11-07",
        "lossL": 1.7,
@@ -21699,18 +21693,18 @@
        "lossL": 0.65,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 1.21,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
-     "lossAvg5L": 1.66,
+     "lossAvg5L": 1.21,
      "lossRateAvg5": 0.0,
      "density": 740.0,
      "last5Raw": [
-      {
-       "date": "2026-12-01",
-       "lossL": 2.8,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-12-02",
        "lossL": 1.66,
@@ -21734,26 +21728,32 @@
        "lossL": 0.65,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 1.21,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
      "win7": {
       "days": 7,
-      "from": "2026-11-29",
-      "to": "2026-12-05",
+      "from": "2026-11-30",
+      "to": "2026-12-06",
       "n": 7,
-      "lossSumL": 4.17,
-      "lossAvgL": 0.6,
+      "lossSumL": 4.78,
+      "lossAvgL": 0.68,
       "lossRateAvg": 0,
       "unloadSumL": 0,
       "unloadDays": 0
      },
      "win30": {
       "days": 30,
-      "from": "2026-11-06",
-      "to": "2026-12-05",
+      "from": "2026-11-07",
+      "to": "2026-12-06",
       "n": 30,
-      "lossSumL": -367.46,
-      "lossAvgL": -12.25,
+      "lossSumL": -369.35,
+      "lossAvgL": -12.31,
       "lossRateAvg": 0.0,
       "unloadSumL": 38714.1,
       "unloadDays": 2
@@ -21763,15 +21763,9 @@
     {
      "tank": "东3",
      "product": "0#柴油",
-     "stockL": 26195.0,
-     "stockT": 19.515275,
+     "stockL": 24802.0,
+     "stockT": 18.47749,
      "last5": [
-      {
-       "date": "2026-12-01",
-       "lossL": -0.01,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-12-02",
        "lossL": 1.05,
@@ -21795,15 +21789,15 @@
        "lossL": 6.84,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 0.55,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
      "series": [
-      {
-       "date": "2026-11-06",
-       "lossL": 0.38,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-11-07",
        "lossL": -129.16,
@@ -21977,18 +21971,18 @@
        "lossL": 6.84,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 0.55,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
-     "lossAvg5L": 0.33,
+     "lossAvg5L": 0.55,
      "lossRateAvg5": 0.0,
      "density": 745.0,
      "last5Raw": [
-      {
-       "date": "2026-12-01",
-       "lossL": -0.01,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-12-02",
        "lossL": 1.05,
@@ -22012,26 +22006,32 @@
        "lossL": 6.84,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 0.55,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
      "win7": {
       "days": 7,
-      "from": "2026-11-29",
-      "to": "2026-12-05",
+      "from": "2026-11-30",
+      "to": "2026-12-06",
       "n": 7,
-      "lossSumL": 8.3,
-      "lossAvgL": 1.19,
+      "lossSumL": 7.79,
+      "lossAvgL": 1.11,
       "lossRateAvg": 0,
       "unloadSumL": 0,
       "unloadDays": 0
      },
      "win30": {
       "days": 30,
-      "from": "2026-11-06",
-      "to": "2026-12-05",
+      "from": "2026-11-07",
+      "to": "2026-12-06",
       "n": 30,
-      "lossSumL": -395.9,
-      "lossAvgL": -13.2,
+      "lossSumL": -395.73,
+      "lossAvgL": -13.19,
       "lossRateAvg": 0.0,
       "unloadSumL": 56092.3,
       "unloadDays": 3
@@ -22041,15 +22041,9 @@
     {
      "tank": "东4",
      "product": "0#柴油",
-     "stockL": 20855.0,
-     "stockT": 17.30965,
+     "stockL": 39852.0,
+     "stockT": 33.07716,
      "last5": [
-      {
-       "date": "2026-12-01",
-       "lossL": 1.93,
-       "lossRate5": 0.0,
-       "unloadL": 22441.0
-      },
       {
        "date": "2026-12-02",
        "lossL": 0.63,
@@ -22073,15 +22067,15 @@
        "lossL": 1.86,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": -152.0,
+       "lossRate5": 0.0,
+       "unloadL": 25497.71
       }
      ],
      "series": [
-      {
-       "date": "2026-11-06",
-       "lossL": -212.42,
-       "lossRate5": 0.0,
-       "unloadL": 38630.05
-      },
       {
        "date": "2026-11-07",
        "lossL": 4.94,
@@ -22255,18 +22249,18 @@
        "lossL": 1.86,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": -152.0,
+       "lossRate5": 0.0,
+       "unloadL": 25497.71
       }
      ],
-     "lossAvg5L": 0.63,
+     "lossAvg5L": 0.48,
      "lossRateAvg5": 0.0,
      "density": 830.0,
      "last5Raw": [
-      {
-       "date": "2026-12-01",
-       "lossL": 1.93,
-       "lossRate5": 0.0,
-       "unloadL": 22441.0
-      },
       {
        "date": "2026-12-02",
        "lossL": 0.63,
@@ -22290,28 +22284,34 @@
        "lossL": 1.86,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": -152.0,
+       "lossRate5": 0.0,
+       "unloadL": 25497.71
       }
      ],
      "win7": {
       "days": 7,
-      "from": "2026-11-29",
-      "to": "2026-12-05",
+      "from": "2026-11-30",
+      "to": "2026-12-06",
       "n": 7,
-      "lossSumL": 6.11,
-      "lossAvgL": 0.87,
+      "lossSumL": -147.53,
+      "lossAvgL": -21.08,
       "lossRateAvg": 0,
-      "unloadSumL": 22441.0,
-      "unloadDays": 1
+      "unloadSumL": 47938.7,
+      "unloadDays": 2
      },
      "win30": {
       "days": 30,
-      "from": "2026-11-06",
-      "to": "2026-12-05",
+      "from": "2026-11-07",
+      "to": "2026-12-06",
       "n": 30,
-      "lossSumL": -1028.74,
-      "lossAvgL": -34.29,
+      "lossSumL": -968.32,
+      "lossAvgL": -32.28,
       "lossRateAvg": 0.0,
-      "unloadSumL": 230304.4,
+      "unloadSumL": 217172.1,
       "unloadDays": 11
      },
      "anomaly": false
@@ -22319,15 +22319,9 @@
     {
      "tank": "东5",
      "product": "95#汽油",
-     "stockL": 19575.0,
-     "stockT": 16.24725,
+     "stockL": 28942.0,
+     "stockT": 24.02186,
      "last5": [
-      {
-       "date": "2026-12-01",
-       "lossL": 0.7,
-       "lossRate5": 0.0,
-       "unloadL": 16085.0
-      },
       {
        "date": "2026-12-02",
        "lossL": 1.21,
@@ -22351,15 +22345,15 @@
        "lossL": 3.63,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": -79.58,
+       "lossRate5": 0.0,
+       "unloadL": 13256.18
       }
      ],
      "series": [
-      {
-       "date": "2026-11-06",
-       "lossL": -122.89,
-       "lossRate5": 0.0,
-       "unloadL": 39897.94
-      },
       {
        "date": "2026-11-07",
        "lossL": 1.04,
@@ -22533,18 +22527,18 @@
        "lossL": 3.63,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": -79.58,
+       "lossRate5": 0.0,
+       "unloadL": 13256.18
       }
      ],
      "lossAvg5L": 1.21,
      "lossRateAvg5": 0.0,
      "density": 830.0,
      "last5Raw": [
-      {
-       "date": "2026-12-01",
-       "lossL": 0.7,
-       "lossRate5": 0.0,
-       "unloadL": 16085.0
-      },
       {
        "date": "2026-12-02",
        "lossL": 1.21,
@@ -22568,28 +22562,34 @@
        "lossL": 3.63,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": -79.58,
+       "lossRate5": 0.0,
+       "unloadL": 13256.18
       }
      ],
      "win7": {
       "days": 7,
-      "from": "2026-11-29",
-      "to": "2026-12-05",
+      "from": "2026-11-30",
+      "to": "2026-12-06",
       "n": 7,
-      "lossSumL": 11.9,
-      "lossAvgL": 1.7,
+      "lossSumL": -69.83,
+      "lossAvgL": -9.98,
       "lossRateAvg": 0,
-      "unloadSumL": 16085.0,
-      "unloadDays": 1
+      "unloadSumL": 29341.2,
+      "unloadDays": 2
      },
      "win30": {
       "days": 30,
-      "from": "2026-11-06",
-      "to": "2026-12-05",
+      "from": "2026-11-07",
+      "to": "2026-12-06",
       "n": 30,
-      "lossSumL": -810.31,
-      "lossAvgL": -27.01,
+      "lossSumL": -767.0,
+      "lossAvgL": -25.57,
       "lossRateAvg": 0.0,
-      "unloadSumL": 200688.0,
+      "unloadSumL": 174046.2,
       "unloadDays": 11
      },
      "anomaly": false
@@ -22875,15 +22875,9 @@
     {
      "tank": "西1",
      "product": "92#汽油",
-     "stockL": 39680.0,
-     "stockT": 29.3632,
+     "stockL": 37935.0,
+     "stockT": 28.0719,
      "last5": [
-      {
-       "date": "2026-12-01",
-       "lossL": 0.94,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-12-02",
        "lossL": -0.94,
@@ -22907,15 +22901,15 @@
        "lossL": 5.69,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 1.29,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
      "series": [
-      {
-       "date": "2026-11-06",
-       "lossL": 1.97,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-11-07",
        "lossL": 1.92,
@@ -23089,18 +23083,18 @@
        "lossL": 5.69,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 1.29,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
      "lossAvg5L": -0.2,
      "lossRateAvg5": 0.0,
      "density": 740.0,
      "last5Raw": [
-      {
-       "date": "2026-12-01",
-       "lossL": 0.94,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-12-02",
        "lossL": -0.94,
@@ -23124,26 +23118,32 @@
        "lossL": 5.69,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 1.29,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
      "win7": {
       "days": 7,
-      "from": "2026-11-29",
-      "to": "2026-12-05",
+      "from": "2026-11-30",
+      "to": "2026-12-06",
       "n": 7,
-      "lossSumL": 6.04,
-      "lossAvgL": 0.86,
+      "lossSumL": 6.78,
+      "lossAvgL": 0.97,
       "lossRateAvg": 0,
       "unloadSumL": 9673.0,
       "unloadDays": 1
      },
      "win30": {
       "days": 30,
-      "from": "2026-11-06",
-      "to": "2026-12-05",
+      "from": "2026-11-07",
+      "to": "2026-12-06",
       "n": 30,
-      "lossSumL": -295.14,
-      "lossAvgL": -9.84,
+      "lossSumL": -295.82,
+      "lossAvgL": -9.86,
       "lossRateAvg": 0.0,
       "unloadSumL": 66512.1,
       "unloadDays": 4
@@ -23153,15 +23153,9 @@
     {
      "tank": "西2",
      "product": "95#汽油",
-     "stockL": 33835.0,
-     "stockT": 25.0379,
+     "stockL": 31398.0,
+     "stockT": 23.23452,
      "last5": [
-      {
-       "date": "2026-12-01",
-       "lossL": 0.22,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-12-02",
        "lossL": -0.26,
@@ -23185,15 +23179,15 @@
        "lossL": 2.23,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 0.45,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
      "series": [
-      {
-       "date": "2026-11-06",
-       "lossL": 0.31,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-11-07",
        "lossL": -2.03,
@@ -23367,18 +23361,18 @@
        "lossL": 2.23,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 0.45,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
-     "lossAvg5L": 0.22,
+     "lossAvg5L": 0.45,
      "lossRateAvg5": 0.0,
      "density": 740.0,
      "last5Raw": [
-      {
-       "date": "2026-12-01",
-       "lossL": 0.22,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-12-02",
        "lossL": -0.26,
@@ -23402,25 +23396,31 @@
        "lossL": 2.23,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 0.45,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
      "win7": {
       "days": 7,
-      "from": "2026-11-29",
-      "to": "2026-12-05",
+      "from": "2026-11-30",
+      "to": "2026-12-06",
       "n": 7,
-      "lossSumL": 4.75,
-      "lossAvgL": 0.68,
+      "lossSumL": 5.18,
+      "lossAvgL": 0.74,
       "lossRateAvg": 0,
       "unloadSumL": 33083.0,
       "unloadDays": 1
      },
      "win30": {
       "days": 30,
-      "from": "2026-11-06",
-      "to": "2026-12-05",
+      "from": "2026-11-07",
+      "to": "2026-12-06",
       "n": 30,
-      "lossSumL": -204.63,
+      "lossSumL": -204.49,
       "lossAvgL": -6.82,
       "lossRateAvg": 0.0,
       "unloadSumL": 83743.8,
@@ -23431,15 +23431,9 @@
     {
      "tank": "西3",
      "product": "0#柴油",
-     "stockL": 16340.0,
-     "stockT": 12.1733,
+     "stockL": 14763.0,
+     "stockT": 10.998435,
      "last5": [
-      {
-       "date": "2026-12-01",
-       "lossL": -2086.97,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-12-02",
        "lossL": 2087.51,
@@ -23463,15 +23457,15 @@
        "lossL": 2.19,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 5.97,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
      "series": [
-      {
-       "date": "2026-11-06",
-       "lossL": 1.6,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-11-07",
        "lossL": -82.76,
@@ -23645,18 +23639,18 @@
        "lossL": 2.19,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 5.97,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
-     "lossAvg5L": 2.19,
+     "lossAvg5L": 3.53,
      "lossRateAvg5": 0.0,
      "density": 745.0,
      "last5Raw": [
-      {
-       "date": "2026-12-01",
-       "lossL": -2086.97,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-12-02",
        "lossL": 2087.51,
@@ -23680,26 +23674,32 @@
        "lossL": 2.19,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 5.97,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
      "win7": {
       "days": 7,
-      "from": "2026-11-29",
-      "to": "2026-12-05",
+      "from": "2026-11-30",
+      "to": "2026-12-06",
       "n": 7,
-      "lossSumL": 7.38,
-      "lossAvgL": 1.05,
+      "lossSumL": 11.44,
+      "lossAvgL": 1.63,
       "lossRateAvg": 0,
       "unloadSumL": 0,
       "unloadDays": 0
      },
      "win30": {
       "days": 30,
-      "from": "2026-11-06",
-      "to": "2026-12-05",
+      "from": "2026-11-07",
+      "to": "2026-12-06",
       "n": 30,
-      "lossSumL": -586.16,
-      "lossAvgL": -19.54,
+      "lossSumL": -581.79,
+      "lossAvgL": -19.39,
       "lossRateAvg": 0.0,
       "unloadSumL": 72773.9,
       "unloadDays": 3
@@ -23709,15 +23709,9 @@
     {
      "tank": "西4",
      "product": "0#柴油",
-     "stockL": 34566.0,
-     "stockT": 28.68978,
+     "stockL": 32595.0,
+     "stockT": 27.05385,
      "last5": [
-      {
-       "date": "2026-12-01",
-       "lossL": -1221.38,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-12-02",
        "lossL": -0.94,
@@ -23741,15 +23735,15 @@
        "lossL": 2.79,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 2.6,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
      "series": [
-      {
-       "date": "2026-11-06",
-       "lossL": 0.72,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-11-07",
        "lossL": -122.58,
@@ -23923,18 +23917,18 @@
        "lossL": 2.79,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 2.6,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
-     "lossAvg5L": -0.11,
+     "lossAvg5L": 1.64,
      "lossRateAvg5": 0.0,
      "density": 830.0,
      "last5Raw": [
-      {
-       "date": "2026-12-01",
-       "lossL": -1221.38,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-12-02",
        "lossL": -0.94,
@@ -23958,26 +23952,32 @@
        "lossL": 2.79,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 2.6,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
      "win7": {
       "days": 7,
-      "from": "2026-11-29",
-      "to": "2026-12-05",
+      "from": "2026-11-30",
+      "to": "2026-12-06",
       "n": 7,
-      "lossSumL": -1216.33,
-      "lossAvgL": -173.76,
+      "lossSumL": -1214.63,
+      "lossAvgL": -173.52,
       "lossRateAvg": 0,
       "unloadSumL": 10184.0,
       "unloadDays": 1
      },
      "win30": {
       "days": 30,
-      "from": "2026-11-06",
-      "to": "2026-12-05",
+      "from": "2026-11-07",
+      "to": "2026-12-06",
       "n": 30,
-      "lossSumL": -1567.72,
-      "lossAvgL": -52.26,
+      "lossSumL": -1565.84,
+      "lossAvgL": -52.19,
       "lossRateAvg": 0.0,
       "unloadSumL": 94461.8,
       "unloadDays": 5
@@ -23987,15 +23987,9 @@
     {
      "tank": "西5",
      "product": "0#柴油",
-     "stockL": 37359.0,
-     "stockT": 31.00797,
+     "stockL": 35558.0,
+     "stockT": 29.51314,
      "last5": [
-      {
-       "date": "2026-12-01",
-       "lossL": 1222.19,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-12-02",
        "lossL": -0.13,
@@ -24019,15 +24013,15 @@
        "lossL": 1.94,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 2.15,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
      "series": [
-      {
-       "date": "2026-11-06",
-       "lossL": 1.36,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-11-07",
        "lossL": -5.43,
@@ -24201,18 +24195,18 @@
        "lossL": 1.94,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 2.15,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
      "lossAvg5L": 1.94,
      "lossRateAvg5": 0.0,
      "density": 830.0,
      "last5Raw": [
-      {
-       "date": "2026-12-01",
-       "lossL": 1222.19,
-       "lossRate5": 0.0,
-       "unloadL": 0.0
-      },
       {
        "date": "2026-12-02",
        "lossL": -0.13,
@@ -24236,26 +24230,32 @@
        "lossL": 1.94,
        "lossRate5": 0.0,
        "unloadL": 0.0
+      },
+      {
+       "date": "2026-12-06",
+       "lossL": 2.15,
+       "lossRate5": 0.0,
+       "unloadL": 0.0
       }
      ],
      "win7": {
       "days": 7,
-      "from": "2026-11-29",
-      "to": "2026-12-05",
+      "from": "2026-11-30",
+      "to": "2026-12-06",
       "n": 7,
-      "lossSumL": 1228.99,
-      "lossAvgL": 175.57,
+      "lossSumL": 1230.76,
+      "lossAvgL": 175.82,
       "lossRateAvg": 0,
       "unloadSumL": 28340.0,
       "unloadDays": 1
      },
      "win30": {
       "days": 30,
-      "from": "2026-11-06",
-      "to": "2026-12-05",
+      "from": "2026-11-07",
+      "to": "2026-12-06",
       "n": 30,
-      "lossSumL": 925.31,
-      "lossAvgL": 30.84,
+      "lossSumL": 926.1,
+      "lossAvgL": 30.87,
       "lossRateAvg": 0.0,
       "unloadSumL": 133657.1,
       "unloadDays": 8
@@ -29646,8 +29646,8 @@
     {
      "tank": "东1",
      "product": "92#汽油",
-     "stockL": 40248.7,
-     "stockT": 29.784037999999995,
+     "stockL": 40248.72,
+     "stockT": 29.7840528,
      "last5": [
       {
        "date": "2026-12-04",
@@ -29772,7 +29772,7 @@
       },
       {
        "date": "2026-12-07",
-       "lossL": -6670.48,
+       "lossL": -6670.46,
        "lossRate5": 0.0,
        "unloadL": 0.0
       }
@@ -29974,8 +29974,8 @@
     {
      "tank": "东3",
      "product": "0#柴油",
-     "stockL": 43392.4,
-     "stockT": 36.015692,
+     "stockL": 43392.39,
+     "stockT": 36.015683700000004,
      "last5": [
       {
        "date": "2026-12-06",
@@ -30118,7 +30118,7 @@
       },
       {
        "date": "2026-12-07",
-       "lossL": 7697.92,
+       "lossL": 7697.91,
        "lossRate5": 0.0,
        "unloadL": 0.0
       }
@@ -30984,8 +30984,8 @@
     {
      "tank": "西1",
      "product": "92#汽油",
-     "stockL": 33645.4,
-     "stockT": 24.897596,
+     "stockL": 33645.38,
+     "stockT": 24.897581199999998,
      "last5": [
       {
        "date": "2026-12-03",
@@ -31116,7 +31116,7 @@
       },
       {
        "date": "2026-12-07",
-       "lossL": 33645.4,
+       "lossL": 33645.38,
        "lossRate5": 0.0,
        "unloadL": 0.0
       }
@@ -31148,8 +31148,8 @@
     {
      "tank": "西2",
      "product": "95#汽油",
-     "stockL": 35652.7,
-     "stockT": 26.561261499999997,
+     "stockL": 35652.73,
+     "stockT": 26.561283850000002,
      "last5": [
       {
        "date": "2026-12-02",
@@ -31340,7 +31340,7 @@
       },
       {
        "date": "2026-12-07",
-       "lossL": 35652.7,
+       "lossL": 35652.73,
        "lossRate5": 0.0,
        "unloadL": 0.0
       }
@@ -31372,8 +31372,8 @@
     {
      "tank": "西3",
      "product": "0#柴油",
-     "stockL": 44517.1,
-     "stockT": 36.949193,
+     "stockL": 44517.11,
+     "stockT": 36.9492013,
      "last5": [
       {
        "date": "2026-12-03",
@@ -31492,7 +31492,7 @@
       },
       {
        "date": "2026-12-07",
-       "lossL": 44517.1,
+       "lossL": 44517.11,
        "lossRate5": 0.0,
        "unloadL": 0.0
       }
@@ -105765,18 +105765,18 @@
      "anomalyCount": 0
     },
     "95#汽油": {
-     "stockL": 33258.6,
+     "stockL": 33258.5,
      "stockT": 25.1,
-     "lossAvg5L": -0.91,
-     "lossSum5L": -2.74,
+     "lossAvg5L": -0.93,
+     "lossSum5L": -2.8,
      "lossRateAvg5": -8e-05,
      "anomalyCount": 0
     },
     "0#柴油": {
-     "stockL": 42363.0,
+     "stockL": 42363.1,
      "stockT": 34.9,
-     "lossAvg5L": -0.92,
-     "lossSum5L": -2.75,
+     "lossAvg5L": -0.91,
+     "lossSum5L": -2.72,
      "lossRateAvg5": -6e-05,
      "anomalyCount": 0
     }
@@ -105785,8 +105785,8 @@
     {
      "tank": "南1",
      "product": "92#汽油",
-     "stockL": 20539.0,
-     "stockT": 15.301555,
+     "stockL": 20539.01,
+     "stockT": 15.301562449999999,
      "last5": [
       {
        "date": "2026-12-02",
@@ -105814,7 +105814,7 @@
       },
       {
        "date": "2026-12-06",
-       "lossL": -5.68,
+       "lossL": -5.67,
        "lossRate5": 0.0,
        "unloadL": 0.0
       }
@@ -105996,7 +105996,7 @@
       },
       {
        "date": "2026-12-06",
-       "lossL": -5.68,
+       "lossL": -5.67,
        "lossRate5": 0.0,
        "unloadL": 0.0
       }
@@ -106031,7 +106031,7 @@
       },
       {
        "date": "2026-12-06",
-       "lossL": -5.68,
+       "lossL": -5.67,
        "lossRate5": 0.0,
        "unloadL": 0.0
       }
@@ -106041,7 +106041,7 @@
       "from": "2026-11-30",
       "to": "2026-12-06",
       "n": 7,
-      "lossSumL": -14.9,
+      "lossSumL": -14.89,
       "lossAvgL": -2.13,
       "lossRateAvg": 0,
       "unloadSumL": 0,
@@ -106052,7 +106052,7 @@
       "from": "2026-11-07",
       "to": "2026-12-06",
       "n": 30,
-      "lossSumL": -49.0,
+      "lossSumL": -48.99,
       "lossAvgL": -1.63,
       "lossRateAvg": 0.0,
       "unloadSumL": 0,
@@ -106063,8 +106063,8 @@
     {
      "tank": "南2",
      "product": "95#汽油",
-     "stockL": 13183.2,
-     "stockT": 9.953316,
+     "stockL": 13183.16,
+     "stockT": 9.953285800000002,
      "last5": [
       {
        "date": "2026-12-02",
@@ -106092,7 +106092,7 @@
       },
       {
        "date": "2026-12-06",
-       "lossL": -0.93,
+       "lossL": -0.97,
        "lossRate5": 0.0,
        "unloadL": 0.0
       }
@@ -106262,12 +106262,12 @@
       },
       {
        "date": "2026-12-06",
-       "lossL": -0.93,
+       "lossL": -0.97,
        "lossRate5": 0.0,
        "unloadL": 0.0
       }
      ],
-     "lossAvg5L": -0.93,
+     "lossAvg5L": -0.97,
      "lossRateAvg5": 0.0,
      "density": 755.0,
      "last5Raw": [
@@ -106297,7 +106297,7 @@
       },
       {
        "date": "2026-12-06",
-       "lossL": -0.93,
+       "lossL": -0.97,
        "lossRate5": 0.0,
        "unloadL": 0.0
       }
@@ -106307,7 +106307,7 @@
       "from": "2026-11-30",
       "to": "2026-12-06",
       "n": 7,
-      "lossSumL": -13.92,
+      "lossSumL": -13.96,
       "lossAvgL": -1.99,
       "lossRateAvg": 0,
       "unloadSumL": 0,
@@ -106318,8 +106318,8 @@
       "from": "2026-11-07",
       "to": "2026-12-06",
       "n": 28,
-      "lossSumL": -43.24,
-      "lossAvgL": -1.54,
+      "lossSumL": -43.28,
+      "lossAvgL": -1.55,
       "lossRateAvg": 0.0,
       "unloadSumL": 0,
       "unloadDays": 0
@@ -106329,8 +106329,8 @@
     {
      "tank": "南3",
      "product": "0#柴油",
-     "stockL": 31641.7,
-     "stockT": 26.1044025,
+     "stockL": 31641.73,
+     "stockT": 26.10442725,
      "last5": [
       {
        "date": "2026-12-02",
@@ -106358,7 +106358,7 @@
       },
       {
        "date": "2026-12-06",
-       "lossL": 2.77,
+       "lossL": 2.8,
        "lossRate5": 0.0,
        "unloadL": 0.0
       }
@@ -106540,7 +106540,7 @@
       },
       {
        "date": "2026-12-06",
-       "lossL": 2.77,
+       "lossL": 2.8,
        "lossRate5": 0.0,
        "unloadL": 0.0
       }
@@ -106575,7 +106575,7 @@
       },
       {
        "date": "2026-12-06",
-       "lossL": 2.77,
+       "lossL": 2.8,
        "lossRate5": 0.0,
        "unloadL": 0.0
       }
@@ -106585,8 +106585,8 @@
       "from": "2026-11-30",
       "to": "2026-12-06",
       "n": 7,
-      "lossSumL": -4.25,
-      "lossAvgL": -0.61,
+      "lossSumL": -4.22,
+      "lossAvgL": -0.6,
       "lossRateAvg": 0,
       "unloadSumL": 0,
       "unloadDays": 0
@@ -106596,7 +106596,7 @@
       "from": "2026-11-07",
       "to": "2026-12-06",
       "n": 30,
-      "lossSumL": 9.86,
+      "lossSumL": 9.89,
       "lossAvgL": 0.33,
       "lossRateAvg": 0.0,
       "unloadSumL": 0,
@@ -107441,8 +107441,8 @@
     {
      "tank": "北1",
      "product": "92#汽油",
-     "stockL": 23237.1,
-     "stockT": 17.3116395,
+     "stockL": 23237.09,
+     "stockT": 17.31163205,
      "last5": [
       {
        "date": "2026-12-02",
@@ -107470,7 +107470,7 @@
       },
       {
        "date": "2026-12-06",
-       "lossL": -3.65,
+       "lossL": -3.66,
        "lossRate5": 0.0,
        "unloadL": 0.0
       }
@@ -107652,7 +107652,7 @@
       },
       {
        "date": "2026-12-06",
-       "lossL": -3.65,
+       "lossL": -3.66,
        "lossRate5": 0.0,
        "unloadL": 0.0
       }
@@ -107687,7 +107687,7 @@
       },
       {
        "date": "2026-12-06",
-       "lossL": -3.65,
+       "lossL": -3.66,
        "lossRate5": 0.0,
        "unloadL": 0.0
       }
@@ -107697,7 +107697,7 @@
       "from": "2026-11-30",
       "to": "2026-12-06",
       "n": 7,
-      "lossSumL": -32.98,
+      "lossSumL": -32.99,
       "lossAvgL": -4.71,
       "lossRateAvg": 0,
       "unloadSumL": 0,
@@ -107708,7 +107708,7 @@
       "from": "2026-11-07",
       "to": "2026-12-06",
       "n": 30,
-      "lossSumL": -63.29,
+      "lossSumL": -63.3,
       "lossAvgL": -2.11,
       "lossRateAvg": 0.0,
       "unloadSumL": 0,
@@ -107719,8 +107719,8 @@
     {
      "tank": "北2",
      "product": "95#汽油",
-     "stockL": 20075.4,
-     "stockT": 15.156927000000001,
+     "stockL": 20075.38,
+     "stockT": 15.1569119,
      "last5": [
       {
        "date": "2026-12-02",
@@ -107748,7 +107748,7 @@
       },
       {
        "date": "2026-12-06",
-       "lossL": -1.81,
+       "lossL": -1.83,
        "lossRate5": 0.0,
        "unloadL": 0.0
       }
@@ -107930,12 +107930,12 @@
       },
       {
        "date": "2026-12-06",
-       "lossL": -1.81,
+       "lossL": -1.83,
        "lossRate5": 0.0,
        "unloadL": 0.0
       }
      ],
-     "lossAvg5L": -1.81,
+     "lossAvg5L": -1.83,
      "lossRateAvg5": 0.0,
      "density": 755.0,
      "last5Raw": [
@@ -107965,7 +107965,7 @@
       },
       {
        "date": "2026-12-06",
-       "lossL": -1.81,
+       "lossL": -1.83,
        "lossRate5": 0.0,
        "unloadL": 0.0
       }
@@ -107975,8 +107975,8 @@
       "from": "2026-11-30",
       "to": "2026-12-06",
       "n": 7,
-      "lossSumL": -12.77,
-      "lossAvgL": -1.82,
+      "lossSumL": -12.79,
+      "lossAvgL": -1.83,
       "lossRateAvg": 0,
       "unloadSumL": 0,
       "unloadDays": 0
@@ -107986,7 +107986,7 @@
       "from": "2026-11-07",
       "to": "2026-12-06",
       "n": 30,
-      "lossSumL": -46.76,
+      "lossSumL": -46.78,
       "lossAvgL": -1.56,
       "lossRateAvg": 0.0,
       "unloadSumL": 0,
@@ -107997,8 +107997,8 @@
     {
      "tank": "北3",
      "product": "0#柴油",
-     "stockL": 10721.3,
-     "stockT": 8.8450725,
+     "stockL": 10721.34,
+     "stockT": 8.8451055,
      "last5": [
       {
        "date": "2026-12-02",
@@ -108026,7 +108026,7 @@
       },
       {
        "date": "2026-12-06",
-       "lossL": -1.61,
+       "lossL": -1.57,
        "lossRate5": 0.0,
        "unloadL": 0.0
       }
@@ -108208,12 +108208,12 @@
       },
       {
        "date": "2026-12-06",
-       "lossL": -1.61,
+       "lossL": -1.57,
        "lossRate5": 0.0,
        "unloadL": 0.0
       }
      ],
-     "lossAvg5L": -1.6,
+     "lossAvg5L": -1.57,
      "lossRateAvg5": 0.0,
      "density": 825.0,
      "last5Raw": [
@@ -108243,7 +108243,7 @@
       },
       {
        "date": "2026-12-06",
-       "lossL": -1.61,
+       "lossL": -1.57,
        "lossRate5": 0.0,
        "unloadL": 0.0
       }
@@ -108253,7 +108253,7 @@
       "from": "2026-11-30",
       "to": "2026-12-06",
       "n": 7,
-      "lossSumL": 1.94,
+      "lossSumL": 1.98,
       "lossAvgL": 0.28,
       "lossRateAvg": 0,
       "unloadSumL": 0,
@@ -108264,7 +108264,7 @@
       "from": "2026-11-07",
       "to": "2026-12-06",
       "n": 30,
-      "lossSumL": -22.81,
+      "lossSumL": -22.77,
       "lossAvgL": -0.76,
       "lossRateAvg": 0.0,
       "unloadSumL": 0,
