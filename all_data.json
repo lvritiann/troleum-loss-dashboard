@@ -32,8 +32,8 @@
    "0#柴油": {
     "stockL": 1604544.6,
     "stockT": 1325.7,
-    "lossAvg5L": 324.7,
-    "lossSum5L": 33119.38,
+    "lossAvg5L": 324.72,
+    "lossSum5L": 33121.9,
     "lossRateAvg5": 0.02064,
     "anomalyCount": 5
    }
@@ -43,7 +43,7 @@
   "windows": {
    "win7": {
     "days": 7,
-    "lossSumL": -34645.24,
+    "lossSumL": -34630.24,
     "lossRate": -9.97,
     "unloadSumL": 2032254.7,
     "tanksCovered": 180,
@@ -21473,9 +21473,9 @@
     "0#柴油": {
      "stockL": 160081.0,
      "stockT": 127.9,
-     "lossAvg5L": 0.44,
-     "lossSum5L": 3.11,
-     "lossRateAvg5": 2e-05,
+     "lossAvg5L": 0.8,
+     "lossSum5L": 5.63,
+     "lossRateAvg5": 4e-05,
      "anomalyCount": 0
     }
    },
@@ -21888,13 +21888,13 @@
       },
       {
        "date": "2026-11-30",
-       "lossL": -0.98,
+       "lossL": 501.02,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
       {
        "date": "2026-12-01",
-       "lossL": -0.2,
+       "lossL": 2.8,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
@@ -21906,7 +21906,7 @@
       },
       {
        "date": "2026-12-03",
-       "lossL": 0.49,
+       "lossL": -504.51,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
@@ -23840,13 +23840,13 @@
       },
       {
        "date": "2026-12-01",
-       "lossL": 1.03,
+       "lossL": -2086.97,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
       {
        "date": "2026-12-02",
-       "lossL": -0.49,
+       "lossL": 2087.51,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
@@ -23990,7 +23990,7 @@
      "last5": [
       {
        "date": "2026-12-10",
-       "lossL": 2.73,
+       "lossL": 0.73,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
@@ -24002,7 +24002,7 @@
       },
       {
        "date": "2026-12-12",
-       "lossL": -1230.63,
+       "lossL": 1.37,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
@@ -24118,19 +24118,19 @@
       },
       {
        "date": "2026-12-01",
-       "lossL": 2.62,
+       "lossL": -1221.38,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
       {
        "date": "2026-12-02",
-       "lossL": 1.06,
+       "lossL": -0.94,
        "lossRate5": 0.0,
        "unloadL": 10184.0
       },
       {
        "date": "2026-12-03",
-       "lossL": 3.89,
+       "lossL": -0.11,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
@@ -24142,37 +24142,37 @@
       },
       {
        "date": "2026-12-05",
-       "lossL": 5.79,
+       "lossL": 2.79,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
       {
        "date": "2026-12-06",
-       "lossL": 0.6,
+       "lossL": 2.6,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
       {
        "date": "2026-12-07",
-       "lossL": 2.31,
+       "lossL": 1.31,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
       {
        "date": "2026-12-08",
-       "lossL": -0.18,
+       "lossL": 0.82,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
       {
        "date": "2026-12-09",
-       "lossL": 1.2,
+       "lossL": 2.2,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
       {
        "date": "2026-12-10",
-       "lossL": 2.73,
+       "lossL": 0.73,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
@@ -24184,7 +24184,7 @@
       },
       {
        "date": "2026-12-12",
-       "lossL": -1230.63,
+       "lossL": 1.37,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
@@ -24201,13 +24201,13 @@
        "unloadL": 0.0
       }
      ],
-     "lossAvg5L": 0.15,
+     "lossAvg5L": 0.73,
      "lossRateAvg5": 0.0,
      "density": 830.0,
      "last5Raw": [
       {
        "date": "2026-12-10",
-       "lossL": 2.73,
+       "lossL": 0.73,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
@@ -24219,7 +24219,7 @@
       },
       {
        "date": "2026-12-12",
-       "lossL": -1230.63,
+       "lossL": 1.37,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
@@ -24241,8 +24241,8 @@
       "from": "2026-12-08",
       "to": "2026-12-14",
       "n": 7,
-      "lossSumL": 2.83,
-      "lossAvgL": 0.4,
+      "lossSumL": 1234.83,
+      "lossAvgL": 176.4,
       "lossRateAvg": 0,
       "unloadSumL": 18502.0,
       "unloadDays": 1
@@ -24268,19 +24268,19 @@
      "last5": [
       {
        "date": "2026-12-10",
-       "lossL": 0.24,
+       "lossL": 5.24,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
       {
        "date": "2026-12-11",
-       "lossL": -0.63,
+       "lossL": 1.37,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
       {
        "date": "2026-12-12",
-       "lossL": 1221.18,
+       "lossL": 2.18,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
@@ -24396,19 +24396,19 @@
       },
       {
        "date": "2026-12-01",
-       "lossL": 2.19,
+       "lossL": 1222.19,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
       {
        "date": "2026-12-02",
-       "lossL": 1.87,
+       "lossL": -0.13,
        "lossRate5": 0.0,
        "unloadL": 28340.0
       },
       {
        "date": "2026-12-03",
-       "lossL": 1.98,
+       "lossL": 0.98,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
@@ -24426,43 +24426,43 @@
       },
       {
        "date": "2026-12-06",
-       "lossL": 0.15,
+       "lossL": 2.15,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
       {
        "date": "2026-12-07",
-       "lossL": 2.46,
+       "lossL": 0.46,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
       {
        "date": "2026-12-08",
-       "lossL": 3.04,
+       "lossL": 0.04,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
       {
        "date": "2026-12-09",
-       "lossL": 2.18,
+       "lossL": 0.18,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
       {
        "date": "2026-12-10",
-       "lossL": 0.24,
+       "lossL": 5.24,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
       {
        "date": "2026-12-11",
-       "lossL": -0.63,
+       "lossL": 1.37,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
       {
        "date": "2026-12-12",
-       "lossL": 1221.18,
+       "lossL": 2.18,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
@@ -24479,25 +24479,25 @@
        "unloadL": 0.0
       }
      ],
-     "lossAvg5L": 0.24,
+     "lossAvg5L": 2.18,
      "lossRateAvg5": 0.0,
      "density": 830.0,
      "last5Raw": [
       {
        "date": "2026-12-10",
-       "lossL": 0.24,
+       "lossL": 5.24,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
       {
        "date": "2026-12-11",
-       "lossL": -0.63,
+       "lossL": 1.37,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
       {
        "date": "2026-12-12",
-       "lossL": 1221.18,
+       "lossL": 2.18,
        "lossRate5": 0.0,
        "unloadL": 0.0
       },
@@ -24519,8 +24519,8 @@
       "from": "2026-12-08",
       "to": "2026-12-14",
       "n": 7,
-      "lossSumL": 3.54,
-      "lossAvgL": 0.51,
+      "lossSumL": -1213.46,
+      "lossAvgL": -173.35,
       "lossRateAvg": 0,
       "unloadSumL": 20020.0,
       "unloadDays": 1
